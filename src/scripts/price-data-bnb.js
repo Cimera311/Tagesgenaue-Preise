@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-02T03:12:39.494185Z
+// Auto-generiert am 2026-12-03T03:12:36.109342Z
 // Quelle: data/price_lists/bnb_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -27614,6 +27614,58 @@ const bnbPriceData = {
     "price_xag": 12.90252073,
     "price_xau": 0.15308533,
     "price_zar": 9623.90836085
+  },
+  "2026-12-02": {
+    "date_iso": "2026-12-02",
+    "time_berlin": "00:00",
+    "symbol": "BNB",
+    "price_eur": 520.71521926,
+    "price_usd": 565.37412109,
+    "price_gbp": 434.43912839,
+    "price_aed": 2076.3364597,
+    "price_ars": 914056.56780032,
+    "price_aud": 853.68495801,
+    "price_bdt": 71086.36245961,
+    "price_bhd": 213.29077943,
+    "price_bmd": 565.37412109,
+    "price_brl": 3161.7976694,
+    "price_cad": 807.00201684,
+    "price_chf": 478.94707532,
+    "price_clp": 581057.59920703,
+    "price_cny": 3767.42699328,
+    "price_czk": 12677.46759253,
+    "price_dkk": 3891.43897987,
+    "price_gel": 1464.31897362,
+    "price_hkd": 4431.9394665,
+    "price_huf": 192029.82623739,
+    "price_idr": 10432509.4319651,
+    "price_ils": 1836.44822012,
+    "price_inr": 52311.49497203,
+    "price_jpy": 90870.03829894,
+    "price_krw": 750444.4310481,
+    "price_kwd": 175.83530928,
+    "price_lkr": 188262.09394209,
+    "price_mmk": 1187257.38557885,
+    "price_mxn": 11122.43547193,
+    "price_myr": 2337.8219907,
+    "price_ngn": 767636.7129073,
+    "price_nok": 5553.36129718,
+    "price_nzd": 1044.06734343,
+    "price_php": 36146.34919745,
+    "price_pkr": 156265.6852109,
+    "price_pln": 2312.22580812,
+    "price_rub": 46840.19546703,
+    "price_sar": 2127.78267784,
+    "price_sek": 5831.32239544,
+    "price_sgd": 731.08357986,
+    "price_thb": 19190.77647915,
+    "price_try": 28753.49174827,
+    "price_twd": 18609.85570048,
+    "price_uah": 25527.06559772,
+    "price_vnd": 14707979.53383799,
+    "price_xag": 13.16860357,
+    "price_xau": 0.15725881,
+    "price_zar": 9853.66527244
   }
 };
 
