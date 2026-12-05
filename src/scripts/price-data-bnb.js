@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-04T03:10:12.765746Z
+// Auto-generiert am 2026-12-05T03:08:47.084400Z
 // Quelle: data/price_lists/bnb_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -27718,6 +27718,58 @@ const bnbPriceData = {
     "price_xag": 12.62503169,
     "price_xau": 0.15333622,
     "price_zar": 9697.81223376
+  },
+  "2026-12-04": {
+    "date_iso": "2026-12-04",
+    "time_berlin": "00:00",
+    "symbol": "BNB",
+    "price_eur": 480.3804702,
+    "price_usd": 519.42008369,
+    "price_gbp": 400.63182707,
+    "price_aed": 1907.77802537,
+    "price_ars": 840139.91001041,
+    "price_aud": 784.66298826,
+    "price_bdt": 64708.66319703,
+    "price_bhd": 195.91798369,
+    "price_bmd": 519.42008369,
+    "price_brl": 2940.02155769,
+    "price_cad": 741.35114458,
+    "price_chf": 443.03053024,
+    "price_clp": 534945.54998856,
+    "price_cny": 3459.51955439,
+    "price_czk": 11689.54898338,
+    "price_dkk": 3589.82231542,
+    "price_gel": 1345.29801675,
+    "price_hkd": 4069.23822252,
+    "price_huf": 177527.49489241,
+    "price_idr": 9566654.71613528,
+    "price_ils": 1692.27322975,
+    "price_inr": 48273.05863659,
+    "price_jpy": 83589.23522761,
+    "price_krw": 684074.84414581,
+    "price_kwd": 161.58795209,
+    "price_lkr": 172986.46740788,
+    "price_mmk": 1090756.20473883,
+    "price_mxn": 10237.2997743,
+    "price_myr": 2165.82592295,
+    "price_ngn": 704420.20366686,
+    "price_nok": 5128.09943702,
+    "price_nzd": 963.91589798,
+    "price_php": 33325.60404315,
+    "price_pkr": 143548.84527427,
+    "price_pln": 2131.55302757,
+    "price_rub": 43008.55584965,
+    "price_sar": 1951.13453918,
+    "price_sek": 5382.51918531,
+    "price_sgd": 672.48798815,
+    "price_thb": 17574.05911147,
+    "price_try": 26487.51759326,
+    "price_twd": 17106.06057723,
+    "price_uah": 23517.97687279,
+    "price_vnd": 13658167.75160326,
+    "price_xag": 11.36437643,
+    "price_xau": 0.13931366,
+    "price_zar": 9031.11751914
   }
 };
 
