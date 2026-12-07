@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-06T03:09:33.335994Z
+// Auto-generiert am 2026-12-07T03:11:00.159136Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -27822,6 +27822,58 @@ const ethPriceData = {
     "price_xag": 30.54840199,
     "price_xau": 0.37291744,
     "price_zar": 24690.49699536
+  },
+  "2026-12-06": {
+    "date_iso": "2026-12-06",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1226.92350961,
+    "price_usd": 1328.5121789,
+    "price_gbp": 1022.64084888,
+    "price_aed": 4878.96097703,
+    "price_ars": 2153636.24709847,
+    "price_aud": 2018.40191085,
+    "price_bdt": 165047.72648835,
+    "price_bhd": 499.83942219,
+    "price_bmd": 1328.5121789,
+    "price_brl": 7575.30929533,
+    "price_cad": 1891.86776837,
+    "price_chf": 1131.5509488,
+    "price_clp": 1373415.89055146,
+    "price_cny": 8858.65206015,
+    "price_czk": 29934.70199968,
+    "price_dkk": 9169.65676123,
+    "price_gel": 3434.20398247,
+    "price_hkd": 10409.09219854,
+    "price_huf": 452688.68630085,
+    "price_idr": 24426290.62377375,
+    "price_ils": 4371.20362225,
+    "price_inr": 123525.71336551,
+    "price_jpy": 213525.2037304,
+    "price_krw": 1750301.51058488,
+    "price_kwd": 412.9560542,
+    "price_lkr": 441087.72471505,
+    "price_mmk": 2789809.15009048,
+    "price_mxn": 26260.56738919,
+    "price_myr": 5563.80900525,
+    "price_ngn": 1803455.28286285,
+    "price_nok": 13177.1137489,
+    "price_nzd": 2469.58324598,
+    "price_php": 85103.82592453,
+    "price_pkr": 366111.5828823,
+    "price_pln": 5458.87514229,
+    "price_rub": 110739.80128388,
+    "price_sar": 4989.45997751,
+    "price_sek": 13777.73410498,
+    "price_sgd": 1721.35323021,
+    "price_thb": 45140.10444706,
+    "price_try": 67693.54229728,
+    "price_twd": 43913.70437125,
+    "price_uah": 59772.92877344,
+    "price_vnd": 34659862.78637834,
+    "price_xag": 28.73825589,
+    "price_xau": 0.35082021,
+    "price_zar": 23212.11684555
   }
 };
 
