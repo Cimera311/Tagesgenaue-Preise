@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-07T03:11:00.344342Z
+// Auto-generiert am 2026-12-08T03:09:01.024131Z
 // Quelle: data/price_lists/usdc_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 

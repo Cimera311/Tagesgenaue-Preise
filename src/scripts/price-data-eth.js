@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-07T03:11:00.159136Z
+// Auto-generiert am 2026-12-08T03:09:00.740026Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -27874,6 +27874,58 @@ const ethPriceData = {
     "price_xag": 28.73825589,
     "price_xau": 0.35082021,
     "price_zar": 23212.11684555
+  },
+  "2026-12-07": {
+    "date_iso": "2026-12-07",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1322.63684534,
+    "price_usd": 1431.28264864,
+    "price_gbp": 1102.28086261,
+    "price_aed": 5256.52865538,
+    "price_ars": 2322270.17550995,
+    "price_aud": 2173.19230341,
+    "price_bdt": 177815.41702883,
+    "price_bhd": 538.75196434,
+    "price_bmd": 1431.28264864,
+    "price_brl": 8161.92079207,
+    "price_cad": 2036.77818545,
+    "price_chf": 1221.74430016,
+    "price_clp": 1478316.61887378,
+    "price_cny": 9547.58560013,
+    "price_czk": 32252.30851199,
+    "price_dkk": 9884.58396232,
+    "price_gel": 3699.86564673,
+    "price_hkd": 11211.7794429,
+    "price_huf": 488185.46400379,
+    "price_idr": 26327877.47506941,
+    "price_ils": 4709.46952655,
+    "price_inr": 133102.58076405,
+    "price_jpy": 230068.18970044,
+    "price_krw": 1886402.23158327,
+    "price_kwd": 445.0158324,
+    "price_lkr": 475209.19788037,
+    "price_mmk": 3005621.99800564,
+    "price_mxn": 28273.21536463,
+    "price_myr": 5994.21173249,
+    "price_ngn": 1940901.27689137,
+    "price_nok": 14204.63583096,
+    "price_nzd": 2661.5645498,
+    "price_php": 91653.85900618,
+    "price_pkr": 394624.8330777,
+    "price_pln": 5886.22861307,
+    "price_rub": 118822.22292456,
+    "price_sar": 5362.30903082,
+    "price_sek": 14854.90761415,
+    "price_sgd": 1854.86359209,
+    "price_thb": 48686.63652892,
+    "price_try": 72987.40562279,
+    "price_twd": 47309.80702865,
+    "price_uah": 64396.81710874,
+    "price_vnd": 37341065.43998429,
+    "price_xag": 30.5021504,
+    "price_xau": 0.37564013,
+    "price_zar": 24926.37272062
   }
 };
 
