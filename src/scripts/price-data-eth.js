@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-08T03:09:00.740026Z
+// Auto-generiert am 2026-12-09T03:11:20.537288Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -27926,6 +27926,58 @@ const ethPriceData = {
     "price_xag": 30.5021504,
     "price_xau": 0.37564013,
     "price_zar": 24926.37272062
+  },
+  "2026-12-08": {
+    "date_iso": "2026-12-08",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1327.72540308,
+    "price_usd": 1443.47004896,
+    "price_gbp": 1110.50192583,
+    "price_aed": 5301.14375481,
+    "price_ars": 2340597.43824159,
+    "price_aud": 2194.07447442,
+    "price_bdt": 180484.41181451,
+    "price_bhd": 544.41627673,
+    "price_bmd": 1443.47004896,
+    "price_brl": 8214.49935463,
+    "price_cad": 2057.30568728,
+    "price_chf": 1230.26952273,
+    "price_clp": 1488113.45246237,
+    "price_cny": 9623.61481642,
+    "price_czk": 32414.70776647,
+    "price_dkk": 9922.59788072,
+    "price_gel": 3734.97875169,
+    "price_hkd": 11309.23707038,
+    "price_huf": 489860.27714746,
+    "price_idr": 26542455.0867864,
+    "price_ils": 4773.99571028,
+    "price_inr": 133849.44979932,
+    "price_jpy": 231432.81598616,
+    "price_krw": 1894842.04056385,
+    "price_kwd": 447.92463436,
+    "price_lkr": 480729.6102397,
+    "price_mmk": 3031214.92931496,
+    "price_mxn": 28631.01190063,
+    "price_myr": 6008.4440788,
+    "price_ngn": 1958601.20533327,
+    "price_nok": 14285.22916604,
+    "price_nzd": 2673.09289711,
+    "price_php": 92576.94581621,
+    "price_pkr": 398830.77452783,
+    "price_pln": 5878.68333875,
+    "price_rub": 120171.74109014,
+    "price_sar": 5409.740337,
+    "price_sek": 14905.4579332,
+    "price_sgd": 1866.1469487,
+    "price_thb": 48859.11118808,
+    "price_try": 73665.48752534,
+    "price_twd": 47605.35352071,
+    "price_uah": 64990.18778351,
+    "price_vnd": 37618153.74853785,
+    "price_xag": 31.82043115,
+    "price_xau": 0.38207209,
+    "price_zar": 25110.46062471
   }
 };
 
