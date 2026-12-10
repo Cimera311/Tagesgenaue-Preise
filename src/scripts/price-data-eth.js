@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-09T03:11:20.537288Z
+// Auto-generiert am 2026-12-10T03:11:30.931837Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -27978,6 +27978,58 @@ const ethPriceData = {
     "price_xag": 31.82043115,
     "price_xau": 0.38207209,
     "price_zar": 25110.46062471
+  },
+  "2026-12-09": {
+    "date_iso": "2026-12-09",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1314.82919434,
+    "price_usd": 1428.57986618,
+    "price_gbp": 1097.57791119,
+    "price_aed": 5246.45955855,
+    "price_ars": 2316143.96553561,
+    "price_aud": 2172.14568647,
+    "price_bdt": 178144.87931844,
+    "price_bhd": 539.22175623,
+    "price_bmd": 1428.57986618,
+    "price_brl": 8160.3339116,
+    "price_cad": 2035.41916464,
+    "price_chf": 1222.63579267,
+    "price_clp": 1468880.10420544,
+    "price_cny": 9535.34203279,
+    "price_czk": 32190.40155447,
+    "price_dkk": 9826.60089591,
+    "price_gel": 3700.02185341,
+    "price_hkd": 11187.76607821,
+    "price_huf": 484610.85796726,
+    "price_idr": 26265869.41959454,
+    "price_ils": 4673.18474405,
+    "price_inr": 132204.42512358,
+    "price_jpy": 229634.21342945,
+    "price_krw": 1883241.10154226,
+    "price_kwd": 443.29547538,
+    "price_lkr": 476039.53162822,
+    "price_mmk": 2999946.28998573,
+    "price_mxn": 28390.37196753,
+    "price_myr": 5922.89212518,
+    "price_ngn": 1948597.22326885,
+    "price_nok": 14090.58750883,
+    "price_nzd": 2639.47130377,
+    "price_php": 91671.96715564,
+    "price_pkr": 394794.04891158,
+    "price_pln": 5857.12459388,
+    "price_rub": 118213.30391651,
+    "price_sar": 5364.37882644,
+    "price_sek": 14786.09447384,
+    "price_sgd": 1847.55805507,
+    "price_thb": 48343.14267155,
+    "price_try": 72956.85090443,
+    "price_twd": 47108.42252179,
+    "price_uah": 64437.050584,
+    "price_vnd": 37183257.0851538,
+    "price_xag": 31.84523094,
+    "price_xau": 0.38068796,
+    "price_zar": 24907.8971133
   }
 };
 
