@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-11T03:12:11.467079Z
+// Auto-generiert am 2026-12-12T03:10:37.356596Z
 // Quelle: data/price_lists/bnb_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28082,6 +28082,58 @@ const bnbPriceData = {
     "price_xag": 9.78602549,
     "price_xau": 0.11977679,
     "price_zar": 7947.86809132
+  },
+  "2026-12-11": {
+    "date_iso": "2026-12-11",
+    "time_berlin": "00:00",
+    "symbol": "BNB",
+    "price_eur": 409.34324144,
+    "price_usd": 440.52064992,
+    "price_gbp": 341.29557613,
+    "price_aed": 1617.81208681,
+    "price_ars": 716978.76685963,
+    "price_aud": 678.50928791,
+    "price_bdt": 54800.64638473,
+    "price_bhd": 166.03619764,
+    "price_bmd": 440.52064992,
+    "price_brl": 2545.24021108,
+    "price_cad": 634.68585313,
+    "price_chf": 381.1063083,
+    "price_clp": 457062.20031971,
+    "price_cny": 2942.14931665,
+    "price_czk": 10027.80282737,
+    "price_dkk": 3059.73088593,
+    "price_gel": 1145.35368978,
+    "price_hkd": 3450.74142,
+    "price_huf": 151041.26325505,
+    "price_idr": 8097408.30038716,
+    "price_ils": 1456.20268119,
+    "price_inr": 40856.63832721,
+    "price_jpy": 71173.14636852,
+    "price_krw": 584531.66129874,
+    "price_kwd": 136.39840883,
+    "price_lkr": 146488.28850909,
+    "price_mmk": 925071.33878981,
+    "price_mxn": 8817.33181564,
+    "price_myr": 1826.79508313,
+    "price_ngn": 602702.73238823,
+    "price_nok": 4382.78928432,
+    "price_nzd": 823.65026956,
+    "price_php": 28301.25047538,
+    "price_pkr": 121690.79743549,
+    "price_pln": 1834.15794528,
+    "price_rub": 36329.58073265,
+    "price_sar": 1649.91238605,
+    "price_sek": 4623.5360221,
+    "price_sgd": 571.64822917,
+    "price_thb": 15016.87980112,
+    "price_try": 22554.23966209,
+    "price_twd": 14559.91187222,
+    "price_uah": 19917.80727127,
+    "price_vnd": 11448564.83065012,
+    "price_xag": 10.2917606,
+    "price_xau": 0.12015641,
+    "price_zar": 7776.85684167
   }
 };
 
