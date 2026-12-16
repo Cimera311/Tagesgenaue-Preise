@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-15T03:11:44.515523Z
+// Auto-generiert am 2026-12-16T03:08:23.559297Z
 // Quelle: data/price_lists/usdc_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -26574,6 +26574,58 @@ const usdcPriceData = {
     "price_xag": 0.02274624,
     "price_xau": 0.00026745,
     "price_zar": 17.46915261
+  },
+  "2026-12-15": {
+    "date_iso": "2026-12-15",
+    "time_berlin": "00:00",
+    "symbol": "USDC",
+    "price_eur": 0.93061109,
+    "price_usd": 0.99974871,
+    "price_gbp": 0.77812942,
+    "price_aed": 3.67157715,
+    "price_ars": 1628.08328176,
+    "price_aud": 1.54919961,
+    "price_bdt": 124.7210674,
+    "price_bhd": 0.37719319,
+    "price_bmd": 0.99974871,
+    "price_brl": 5.76944985,
+    "price_cad": 1.44237546,
+    "price_chf": 0.86640623,
+    "price_clp": 1030.66877671,
+    "price_cny": 6.67712171,
+    "price_czk": 22.80451709,
+    "price_dkk": 6.95666145,
+    "price_gel": 2.59434791,
+    "price_hkd": 7.83148656,
+    "price_huf": 342.60582513,
+    "price_idr": 18408.82294789,
+    "price_ils": 3.33436191,
+    "price_inr": 92.15998362,
+    "price_jpy": 161.72854958,
+    "price_krw": 1323.90772219,
+    "price_kwd": 0.3095362,
+    "price_lkr": 333.00469037,
+    "price_mmk": 2099.42231083,
+    "price_mxn": 19.80822121,
+    "price_myr": 4.17155148,
+    "price_ngn": 1368.65598873,
+    "price_nok": 10.06146305,
+    "price_nzd": 1.86928316,
+    "price_php": 64.09888277,
+    "price_pkr": 276.74241588,
+    "price_pln": 4.15568547,
+    "price_rub": 83.23062101,
+    "price_sar": 3.76554053,
+    "price_sek": 10.53613375,
+    "price_sgd": 1.29887153,
+    "price_thb": 34.05144118,
+    "price_try": 51.21486116,
+    "price_twd": 33.06129005,
+    "price_uah": 45.36462162,
+    "price_vnd": 26035.12274673,
+    "price_xag": 0.0238465,
+    "price_xau": 0.00027282,
+    "price_zar": 17.6212579
   }
 };
 
