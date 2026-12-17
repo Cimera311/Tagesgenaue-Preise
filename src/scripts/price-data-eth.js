@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-16T03:08:23.396541Z
+// Auto-generiert am 2026-12-17T03:08:22.643895Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28342,6 +28342,58 @@ const ethPriceData = {
     "price_xag": 33.00282163,
     "price_xau": 0.37757651,
     "price_zar": 24387.28217187
+  },
+  "2026-12-16": {
+    "date_iso": "2026-12-16",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1281.9461204,
+    "price_usd": 1379.32657671,
+    "price_gbp": 1074.23746919,
+    "price_aed": 5065.57685298,
+    "price_ars": 2242748.87537921,
+    "price_aud": 2145.31352187,
+    "price_bdt": 171943.2620453,
+    "price_bhd": 518.7647255,
+    "price_bmd": 1379.32657671,
+    "price_brl": 7976.23179516,
+    "price_cad": 1989.5378956,
+    "price_chf": 1197.29408973,
+    "price_clp": 1403032.60327133,
+    "price_cny": 9242.86739055,
+    "price_czk": 31409.09100082,
+    "price_dkk": 9583.18174019,
+    "price_gel": 3579.35246657,
+    "price_hkd": 10806.69269017,
+    "price_huf": 471945.09452939,
+    "price_idr": 25390574.65780611,
+    "price_ils": 4670.36530559,
+    "price_inr": 126912.18315502,
+    "price_jpy": 223160.62614945,
+    "price_krw": 1850908.24075876,
+    "price_kwd": 427.23261387,
+    "price_lkr": 459899.65346855,
+    "price_mmk": 2896516.8447687,
+    "price_mxn": 27471.35638578,
+    "price_myr": 5764.06783143,
+    "price_ngn": 1884987.69973614,
+    "price_nok": 13928.27287313,
+    "price_nzd": 2573.33786919,
+    "price_php": 88111.38309976,
+    "price_pkr": 380438.49492307,
+    "price_pln": 5717.65349212,
+    "price_rub": 114469.30569302,
+    "price_sar": 5191.90523616,
+    "price_sek": 14537.10210679,
+    "price_sgd": 1793.39351841,
+    "price_thb": 46862.75975581,
+    "price_try": 70708.97003267,
+    "price_twd": 45681.7789615,
+    "price_uah": 62545.88362482,
+    "price_vnd": 35930389.64460522,
+    "price_xag": 32.45869921,
+    "price_xau": 0.37330094,
+    "price_zar": 24325.62557378
   }
 };
 
