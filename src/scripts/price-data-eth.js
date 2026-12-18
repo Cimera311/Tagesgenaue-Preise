@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-17T03:08:22.643895Z
+// Auto-generiert am 2026-12-18T03:08:47.929728Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28394,6 +28394,58 @@ const ethPriceData = {
     "price_xag": 32.45869921,
     "price_xau": 0.37330094,
     "price_zar": 24325.62557378
+  },
+  "2026-12-17": {
+    "date_iso": "2026-12-17",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1273.73978529,
+    "price_usd": 1359.26327104,
+    "price_gbp": 1065.26549962,
+    "price_aed": 4991.89436288,
+    "price_ars": 2200489.28941562,
+    "price_aud": 2126.56466901,
+    "price_bdt": 170061.97185646,
+    "price_bhd": 514.41998124,
+    "price_bmd": 1359.26327104,
+    "price_brl": 7831.93904138,
+    "price_cad": 1968.33283163,
+    "price_chf": 1186.18148242,
+    "price_clp": 1387003.33743149,
+    "price_cny": 9123.10322254,
+    "price_czk": 31226.77241934,
+    "price_dkk": 9521.91378479,
+    "price_gel": 3547.6771374,
+    "price_hkd": 10648.8014848,
+    "price_huf": 467439.66149919,
+    "price_idr": 25018599.7666935,
+    "price_ils": 4607.19567191,
+    "price_inr": 125181.96125529,
+    "price_jpy": 220400.73346137,
+    "price_krw": 1840712.78023276,
+    "price_kwd": 420.70965281,
+    "price_lkr": 454812.63990173,
+    "price_mmk": 2854384.9060126,
+    "price_mxn": 27170.73081857,
+    "price_myr": 5683.0797362,
+    "price_ngn": 1870427.81674216,
+    "price_nok": 13794.44252821,
+    "price_nzd": 2557.38859982,
+    "price_php": 87210.32467337,
+    "price_pkr": 376700.87151549,
+    "price_pln": 5692.28874486,
+    "price_rub": 113912.11510048,
+    "price_sar": 5104.40738014,
+    "price_sek": 14480.99689157,
+    "price_sgd": 1772.42901269,
+    "price_thb": 46187.76594981,
+    "price_try": 69652.45458579,
+    "price_twd": 44967.14753242,
+    "price_uah": 61858.51374915,
+    "price_vnd": 35429774.3815824,
+    "price_xag": 31.94491606,
+    "price_xau": 0.37135073,
+    "price_zar": 24076.48623796
   }
 };
 

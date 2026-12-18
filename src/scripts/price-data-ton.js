@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-17T03:08:22.740856Z
+// Auto-generiert am 2026-12-18T03:08:48.029558Z
 // Quelle: data/price_lists/toncoin_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28238,6 +28238,58 @@ const tonPriceData = {
     "price_xag": 0.01641717,
     "price_xau": 0.00018881,
     "price_zar": 12.30357483
+  },
+  "2026-12-17": {
+    "date_iso": "2026-12-17",
+    "time_berlin": "00:00",
+    "symbol": "TON",
+    "price_eur": 0.68641574,
+    "price_usd": 0.73250417,
+    "price_gbp": 0.57406938,
+    "price_aed": 2.69012158,
+    "price_ars": 1185.83914099,
+    "price_aud": 1.14600132,
+    "price_bdt": 91.64604599,
+    "price_bhd": 0.27721987,
+    "price_bmd": 0.73250417,
+    "price_brl": 4.2206158,
+    "price_cad": 1.0607305,
+    "price_chf": 0.63923076,
+    "price_clp": 747.45323875,
+    "price_cny": 4.91642152,
+    "price_czk": 16.82804327,
+    "price_dkk": 5.13133971,
+    "price_gel": 1.91183589,
+    "price_hkd": 5.73861716,
+    "price_huf": 251.90226979,
+    "price_idr": 13482.47182975,
+    "price_ils": 2.48280825,
+    "price_inr": 67.46030081,
+    "price_jpy": 118.77350083,
+    "price_krw": 991.956322,
+    "price_kwd": 0.22671956,
+    "price_lkr": 245.09759389,
+    "price_mmk": 1538.22214055,
+    "price_mxn": 14.64225082,
+    "price_myr": 3.06259995,
+    "price_ngn": 1007.96969391,
+    "price_nok": 7.43379664,
+    "price_nzd": 1.37817144,
+    "price_php": 46.99746415,
+    "price_pkr": 203.00332296,
+    "price_pln": 3.06756267,
+    "price_rub": 61.38700396,
+    "price_sar": 2.75075461,
+    "price_sek": 7.80377937,
+    "price_sgd": 0.95515834,
+    "price_thb": 24.89049184,
+    "price_try": 37.53556416,
+    "price_twd": 24.23270309,
+    "price_uah": 33.33542552,
+    "price_vnd": 19093.03236346,
+    "price_xag": 0.01721505,
+    "price_xau": 0.00020012,
+    "price_zar": 12.97476879
   }
 };
 
