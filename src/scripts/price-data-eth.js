@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-20T03:08:51.994783Z
+// Auto-generiert am 2026-12-21T03:09:58.585483Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28550,6 +28550,58 @@ const ethPriceData = {
     "price_xag": 35.50600116,
     "price_xau": 0.41531553,
     "price_zar": 26914.51241648
+  },
+  "2026-12-20": {
+    "date_iso": "2026-12-20",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1465.29193959,
+    "price_usd": 1563.24653043,
+    "price_gbp": 1224.05955125,
+    "price_aed": 5741.02288302,
+    "price_ars": 2539493.98869159,
+    "price_aud": 2418.7628959,
+    "price_bdt": 195297.85849898,
+    "price_bhd": 591.44338206,
+    "price_bmd": 1563.24653043,
+    "price_brl": 8875.4885012,
+    "price_cad": 2256.46820436,
+    "price_chf": 1360.64978009,
+    "price_clp": 1582693.31727357,
+    "price_cny": 10482.50593448,
+    "price_czk": 35891.51660342,
+    "price_dkk": 10955.54433459,
+    "price_gel": 4040.99228117,
+    "price_hkd": 12248.97451388,
+    "price_huf": 536443.67938406,
+    "price_idr": 28804224.24514153,
+    "price_ils": 5193.24566629,
+    "price_inr": 144304.10323914,
+    "price_jpy": 252862.94253051,
+    "price_krw": 2100221.71363937,
+    "price_kwd": 484.45947926,
+    "price_lkr": 522839.5514649,
+    "price_mmk": 3282739.55158689,
+    "price_mxn": 31452.28570537,
+    "price_myr": 6541.71775591,
+    "price_ngn": 2153481.52293129,
+    "price_nok": 15619.33403349,
+    "price_nzd": 2921.1371804,
+    "price_php": 100321.33671118,
+    "price_pkr": 434015.5350016,
+    "price_pln": 6501.62986188,
+    "price_rub": 130107.57523103,
+    "price_sar": 5867.72088782,
+    "price_sek": 16477.2437294,
+    "price_sgd": 2035.65963193,
+    "price_thb": 53456.56731647,
+    "price_try": 80341.17953587,
+    "price_twd": 51772.84919217,
+    "price_uah": 70989.15565207,
+    "price_vnd": 40714847.16626994,
+    "price_xag": 36.64131061,
+    "price_xau": 0.4285953,
+    "price_zar": 27775.10778923
   }
 };
 
