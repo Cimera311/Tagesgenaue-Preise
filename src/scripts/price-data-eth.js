@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-21T03:09:58.585483Z
+// Auto-generiert am 2026-12-22T03:08:46.405869Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28602,6 +28602,58 @@ const ethPriceData = {
     "price_xag": 36.64131061,
     "price_xau": 0.4285953,
     "price_zar": 27775.10778923
+  },
+  "2026-12-21": {
+    "date_iso": "2026-12-21",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1442.57959925,
+    "price_usd": 1540.71053462,
+    "price_gbp": 1205.30401408,
+    "price_aed": 5658.2594384,
+    "price_ars": 2502838.52133932,
+    "price_aud": 2383.31588174,
+    "price_bdt": 192482.4153583,
+    "price_bhd": 582.9170458,
+    "price_bmd": 1540.71053462,
+    "price_brl": 8747.53813137,
+    "price_cad": 2221.87098766,
+    "price_chf": 1337.82360858,
+    "price_clp": 1560507.77138037,
+    "price_cny": 10331.74754652,
+    "price_czk": 35332.07317018,
+    "price_dkk": 10784.15254364,
+    "price_gel": 3981.65669391,
+    "price_hkd": 12071.04642479,
+    "price_huf": 527989.04665191,
+    "price_idr": 28396741.18234427,
+    "price_ils": 5118.39138565,
+    "price_inr": 142252.79295559,
+    "price_jpy": 249130.58238267,
+    "price_krw": 2071005.6274415,
+    "price_kwd": 479.8096154,
+    "price_lkr": 515302.2182849,
+    "price_mmk": 3235415.08718068,
+    "price_mxn": 30990.00576445,
+    "price_myr": 6447.41137424,
+    "price_ngn": 2130557.36053313,
+    "price_nok": 15371.74603946,
+    "price_nzd": 2875.64068882,
+    "price_php": 98852.75209381,
+    "price_pkr": 427758.7021292,
+    "price_pln": 6391.96428352,
+    "price_rub": 128610.73330138,
+    "price_sar": 5794.47519748,
+    "price_sek": 16232.28217578,
+    "price_sgd": 2006.24392621,
+    "price_thb": 52837.8804818,
+    "price_try": 79197.68285989,
+    "price_twd": 51022.42582251,
+    "price_uah": 69965.76536567,
+    "price_vnd": 40127895.8394146,
+    "price_xag": 35.52767562,
+    "price_xau": 0.41933519,
+    "price_zar": 27379.84827607
   }
 };
 
