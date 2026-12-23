@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-22T03:08:46.405869Z
+// Auto-generiert am 2026-12-23T03:08:30.316958Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28654,6 +28654,58 @@ const ethPriceData = {
     "price_xag": 35.52767562,
     "price_xau": 0.41933519,
     "price_zar": 27379.84827607
+  },
+  "2026-12-22": {
+    "date_iso": "2026-12-22",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1388.04466132,
+    "price_usd": 1485.7776279,
+    "price_gbp": 1162.79482982,
+    "price_aed": 5456.51833848,
+    "price_ars": 2416889.50624679,
+    "price_aud": 2288.14509186,
+    "price_bdt": 185862.72387868,
+    "price_bhd": 560.26445682,
+    "price_bmd": 1485.7776279,
+    "price_brl": 8382.60879887,
+    "price_cad": 2134.27498915,
+    "price_chf": 1286.30603825,
+    "price_clp": 1491319.57845578,
+    "price_cny": 9963.62477272,
+    "price_czk": 33947.95950981,
+    "price_dkk": 10374.78401569,
+    "price_gel": 3838.65507945,
+    "price_hkd": 11634.82299126,
+    "price_huf": 507244.84469606,
+    "price_idr": 27317310.7184781,
+    "price_ils": 4926.32602085,
+    "price_inr": 137251.13762403,
+    "price_jpy": 240252.47109847,
+    "price_krw": 1979812.01214966,
+    "price_kwd": 459.09042925,
+    "price_lkr": 495307.95716994,
+    "price_mmk": 3120058.72971637,
+    "price_mxn": 29635.24627729,
+    "price_myr": 6218.12795054,
+    "price_ngn": 2072734.07980705,
+    "price_nok": 14783.73255095,
+    "price_nzd": 2765.89243078,
+    "price_php": 95394.34071334,
+    "price_pkr": 410738.43062957,
+    "price_pln": 6144.02924868,
+    "price_rub": 122743.89640341,
+    "price_sar": 5588.4509345,
+    "price_sek": 15602.56688835,
+    "price_sgd": 1932.58067617,
+    "price_thb": 50754.16376919,
+    "price_try": 76464.35402641,
+    "price_twd": 49076.27657978,
+    "price_uah": 67203.19451571,
+    "price_vnd": 38818488.65395948,
+    "price_xag": 35.13569906,
+    "price_xau": 0.40994091,
+    "price_zar": 26331.99562338
   }
 };
 
