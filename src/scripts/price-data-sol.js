@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-23T03:08:30.425176Z
+// Auto-generiert am 2026-12-24T03:08:32.263884Z
 // Quelle: data/price_lists/solana_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -28654,6 +28654,58 @@ const solPriceData = {
     "price_xag": 1.37114645,
     "price_xau": 0.01599766,
     "price_zar": 1027.58799152
+  },
+  "2026-12-23": {
+    "date_iso": "2026-12-23",
+    "time_berlin": "00:00",
+    "symbol": "SOL",
+    "price_eur": 56.41080986,
+    "price_usd": 60.37406539,
+    "price_gbp": 47.17804554,
+    "price_aed": 221.72375513,
+    "price_ars": 98258.41106115,
+    "price_aud": 92.81323184,
+    "price_bdt": 7553.31485728,
+    "price_bhd": 22.75752096,
+    "price_bmd": 60.37406539,
+    "price_brl": 341.70513528,
+    "price_cad": 86.6147473,
+    "price_chf": 52.21801215,
+    "price_clp": 61606.18915465,
+    "price_cny": 404.86848249,
+    "price_czk": 1379.11421018,
+    "price_dkk": 421.68350493,
+    "price_gel": 155.98243533,
+    "price_hkd": 472.97845799,
+    "price_huf": 20727.28241154,
+    "price_idr": 1111365.79564859,
+    "price_ils": 201.52881138,
+    "price_inr": 5599.6069619,
+    "price_jpy": 9757.38476459,
+    "price_krw": 80739.99555404,
+    "price_kwd": 18.65317124,
+    "price_lkr": 20125.3502628,
+    "price_mmk": 126782.51860997,
+    "price_mxn": 1204.39281206,
+    "price_myr": 252.02549855,
+    "price_ngn": 84331.70201423,
+    "price_nok": 599.31571787,
+    "price_nzd": 112.0320477,
+    "price_php": 3877.8257972,
+    "price_pkr": 16662.20162061,
+    "price_pln": 250.50884166,
+    "price_rub": 4991.24111125,
+    "price_sar": 227.08479102,
+    "price_sek": 634.54863383,
+    "price_sgd": 78.52371692,
+    "price_thb": 2055.73692644,
+    "price_try": 3108.59023063,
+    "price_twd": 1997.95284808,
+    "price_uah": 2724.14707933,
+    "price_vnd": 1576140.61911782,
+    "price_xag": 1.4498536,
+    "price_xau": 0.01674112,
+    "price_zar": 1074.89786781
   }
 };
 
