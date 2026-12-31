@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-31T03:08:32.712978Z
+// Auto-generiert am 2026-12-31T11:17:47.190413Z
 // Quelle: data/price_lists/bitcoin_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -56942,6 +56942,58 @@ const btcPriceData = {
     "price_xag": 1168.62786494,
     "price_xau": 13.5668437,
     "price_zar": 859800.60527575
+  },
+  "2026-12-31": {
+    "date_iso": "2026-12-31",
+    "time_berlin": "12:16",
+    "symbol": "BTC",
+    "price_eur": 47146.86723695,
+    "price_usd": 49962.02764673,
+    "price_gbp": 39338.65167023,
+    "price_aed": 183485.54653261,
+    "price_ars": 81363921.44551735,
+    "price_aud": 77205.37204396,
+    "price_bdt": 6256969.05170392,
+    "price_bhd": 18834.3854101,
+    "price_bmd": 49962.02764673,
+    "price_brl": 285687.87028676,
+    "price_cad": 72080.26724796,
+    "price_chf": 43419.99974667,
+    "price_clp": 51042160.81930923,
+    "price_cny": 332872.00919633,
+    "price_czk": 1154538.52270945,
+    "price_dkk": 352448.13086887,
+    "price_gel": 129296.23172669,
+    "price_hkd": 391797.97403329,
+    "price_huf": 17130317.34317551,
+    "price_idr": 923570563.9622146,
+    "price_ils": 166231.16028481,
+    "price_inr": 4680520.29101242,
+    "price_jpy": 8115407.09369956,
+    "price_krw": 66675259.28515947,
+    "price_kwd": 15444.31194818,
+    "price_lkr": 16692087.25867279,
+    "price_mmk": 104917759.95674719,
+    "price_mxn": 1000103.54703811,
+    "price_myr": 208426.59073386,
+    "price_ngn": 69637074.13400997,
+    "price_nok": 499897.66564478,
+    "price_nzd": 93448.87658639,
+    "price_php": 3213557.76812365,
+    "price_pkr": 13793329.9845355,
+    "price_pln": 209526.45481047,
+    "price_rub": 4146890.6624779,
+    "price_sar": 187626.19953586,
+    "price_sek": 529022.53004116,
+    "price_sgd": 65083.53493429,
+    "price_thb": 1699189.87446689,
+    "price_try": 2587720.81938976,
+    "price_twd": 1652833.80620354,
+    "price_uah": 2263300.2868661,
+    "price_vnd": 1296200161.1769848,
+    "price_xag": 1235.56793839,
+    "price_xau": 14.18821661,
+    "price_zar": 898674.58550991
   }
 };
 
