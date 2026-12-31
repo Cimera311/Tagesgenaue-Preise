@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-31T11:17:47.312452Z
+// Auto-generiert am 2026-12-31T11:19:09.775013Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 

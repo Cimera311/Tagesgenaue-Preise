@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-31T11:17:47.376757Z
+// Auto-generiert am 2026-12-31T11:19:09.843450Z
 // Quelle: data/price_lists/solana_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 

@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-31T11:17:47.407948Z
+// Auto-generiert am 2026-12-31T11:19:09.876419Z
 // Quelle: data/price_lists/toncoin_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 

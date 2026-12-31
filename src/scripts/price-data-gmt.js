@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-31T11:17:47.259722Z
+// Auto-generiert am 2026-12-31T11:19:09.719061Z
 // Quelle: data/price_lists/gomining_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
