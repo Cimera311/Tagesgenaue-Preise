@@ -1,0 +1,38 @@
+name: Fetch Today's Price Lists
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch-price-lists-today:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch and refresh today's CSV rows
+        run: python fill_price_lists_today.py
+
+      - name: Convert price list CSVs to JS
+        run: python convert-price-lists-to-js.py
+
+      - name: Commit and push updated price lists
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/price_lists/*.csv src/scripts/price-data-*.js
+          if git diff --staged --quiet; then
+            echo "No price list changes."
+            exit 0
+          fi
+          git commit -m "chore: refresh today's price lists ($(date -u +'%Y-%m-%dT%H:%M:%SZ'))"
+          git push

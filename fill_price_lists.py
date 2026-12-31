@@ -8,6 +8,7 @@ import ssl
 import sys
 import time
 import urllib.request
+import csv
 from datetime import datetime
 
 _ssl_ctx = ssl.create_default_context()
@@ -71,9 +72,8 @@ def fetch_history(coin_id, date_str):
         return json.loads(resp.read())
 
 
-def process_date(date_iso):
-    d = datetime.strptime(date_iso, "%Y-%m-%d")
-    time_berlin = "00:00"
+def process_date(date_iso, overwrite_existing=False, time_berlin="00:00"):
+    os.makedirs(DATA_DIR, exist_ok=True)
     requests_since_batch_pause = 0
 
     for idx, (coin_id, symbol, filename) in enumerate(COINS):
@@ -84,7 +84,8 @@ def process_date(date_iso):
             with open(filepath, "w", encoding="utf-8", newline="") as f:
                 f.write(";".join(HEADER) + "\n")
 
-        if date_in_file(filepath, date_iso):
+        already_exists = date_in_file(filepath, date_iso)
+        if already_exists and not overwrite_existing:
             print(f"  {symbol} {date_iso}: bereits vorhanden, übersprungen.")
             continue
 
@@ -126,8 +127,17 @@ def process_date(date_iso):
         for cur in CURRENCIES:
             row.append(fmt(prices.get(cur)))
 
-        with open(filepath, "a", encoding="utf-8", newline="") as f:
-            f.write(";".join(row) + "\n")
+        if overwrite_existing and already_exists:
+            with open(filepath, "r", encoding="utf-8", newline="") as f:
+                rows = list(csv.reader(f, delimiter=";"))
+            rows = [existing for existing in rows if not existing or existing[0] != date_iso]
+            rows.append(row)
+            with open(filepath, "w", encoding="utf-8", newline="") as f:
+                writer = csv.writer(f, delimiter=";", lineterminator="\n")
+                writer.writerows(rows)
+        else:
+            with open(filepath, "a", encoding="utf-8", newline="") as f:
+                f.write(";".join(row) + "\n")
         print("OK")
 
         time.sleep(2)  # Rate-limit-Pause zwischen Coins
