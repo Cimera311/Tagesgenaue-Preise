@@ -1,4 +1,4 @@
-// Auto-generiert am 2026-12-30T03:09:18.066617Z
+// Auto-generiert am 2026-12-31T03:08:32.871358Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -29070,6 +29070,58 @@ const ethPriceData = {
     "price_xag": 37.39905492,
     "price_xau": 0.43666776,
     "price_zar": 28068.97286358
+  },
+  "2026-12-30": {
+    "date_iso": "2026-12-30",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1445.8516386,
+    "price_usd": 1536.57894225,
+    "price_gbp": 1206.94434466,
+    "price_aed": 5643.0861654,
+    "price_ars": 2503845.70594181,
+    "price_aud": 2365.7814758,
+    "price_bdt": 192434.06924423,
+    "price_bhd": 579.73586912,
+    "price_bmd": 1536.57894225,
+    "price_brl": 8718.39526041,
+    "price_cad": 2214.53754709,
+    "price_chf": 1333.62759555,
+    "price_clp": 1576191.94737666,
+    "price_cny": 10269.11072892,
+    "price_czk": 35431.89700029,
+    "price_dkk": 10808.25018239,
+    "price_gel": 3970.92718018,
+    "price_hkd": 12045.35757168,
+    "price_huf": 527338.42731162,
+    "price_idr": 28395978.85269805,
+    "price_ils": 5080.65985806,
+    "price_inr": 143781.93104722,
+    "price_jpy": 250049.79614003,
+    "price_krw": 2045894.2942678,
+    "price_kwd": 475.47898789,
+    "price_lkr": 513570.35423437,
+    "price_mmk": 3226738.94976857,
+    "price_mxn": 30593.43886142,
+    "price_myr": 6392.62937342,
+    "price_ngn": 2138825.69286929,
+    "price_nok": 15376.15057426,
+    "price_nzd": 2865.1496565,
+    "price_php": 98732.87686083,
+    "price_pkr": 425067.83865469,
+    "price_pln": 6408.2978689,
+    "price_rub": 125987.61548444,
+    "price_sar": 5770.3886576,
+    "price_sek": 16233.82284246,
+    "price_sgd": 1999.05078939,
+    "price_thb": 52240.07000268,
+    "price_try": 79438.511447,
+    "price_twd": 50739.37325189,
+    "price_uah": 69364.93499822,
+    "price_vnd": 39885247.89516119,
+    "price_xag": 37.37940325,
+    "price_xau": 0.43394526,
+    "price_zar": 27501.34110489
   }
 };
 
