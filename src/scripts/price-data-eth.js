@@ -1,4 +1,4 @@
-// Auto-generiert am 2027-01-01T03:09:04.485723Z
+// Auto-generiert am 2027-01-02T03:08:13.316656Z
 // Quelle: data/price_lists/ethereum_prices.csv
 // Nicht manuell bearbeiten – stattdessen CSV neu konvertieren.
 
@@ -29174,6 +29174,58 @@ const ethPriceData = {
     "price_xag": 39.45882046,
     "price_xau": 0.4531117,
     "price_zar": 28699.86993243
+  },
+  "2027-01-01": {
+    "date_iso": "2027-01-01",
+    "time_berlin": "00:00",
+    "symbol": "ETH",
+    "price_eur": 1515.17996545,
+    "price_usd": 1597.77031057,
+    "price_gbp": 1260.81333423,
+    "price_aed": 5867.81146557,
+    "price_ars": 2602006.09572988,
+    "price_aud": 2466.73367168,
+    "price_bdt": 200120.31278326,
+    "price_bhd": 602.51918412,
+    "price_bmd": 1597.77031057,
+    "price_brl": 9126.54709804,
+    "price_cad": 2308.77330546,
+    "price_chf": 1396.57747529,
+    "price_clp": 1632312.63793292,
+    "price_cny": 10651.85532949,
+    "price_czk": 37075.67687065,
+    "price_dkk": 11327.48848302,
+    "price_gel": 4125.87433988,
+    "price_hkd": 12531.54741805,
+    "price_huf": 551106.9299481,
+    "price_idr": 29594930.82265352,
+    "price_ils": 5389.91357237,
+    "price_inr": 149568.47230702,
+    "price_jpy": 260227.94139941,
+    "price_krw": 2126333.33415448,
+    "price_kwd": 493.75256799,
+    "price_lkr": 533972.11838793,
+    "price_mmk": 3355237.76368463,
+    "price_mxn": 32028.20701786,
+    "price_myr": 6675.96368866,
+    "price_ngn": 2221715.59455278,
+    "price_nok": 16034.82019878,
+    "price_nzd": 3000.94817502,
+    "price_php": 102817.8472324,
+    "price_pkr": 441190.07578413,
+    "price_pln": 6719.46618091,
+    "price_rub": 134051.57254996,
+    "price_sar": 5999.34790639,
+    "price_sek": 17025.59117728,
+    "price_sgd": 2083.3838366,
+    "price_thb": 54460.58581976,
+    "price_try": 82829.59205452,
+    "price_twd": 52929.57674385,
+    "price_uah": 72562.87766062,
+    "price_vnd": 41576131.75355501,
+    "price_xag": 37.56294089,
+    "price_xau": 0.44592172,
+    "price_zar": 28827.12373151
   }
 };
 
